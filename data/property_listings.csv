@@ -1,0 +1,104 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+L0001,Perungudi,3,1500,145.71,Full,
+L0002,Adyar,4,2350,362.81,Unfurnished,parking;clubhouse;power backup;swimming pool;lift
+L0003,Sholinganallur,2,1100,63.25,Full,parking;clubhouse
+L0004,Tambaram,3,1210,56.56,Unfurnished,security;lift;garden
+L0005,T Nagar,3,1450,243.26,Semi,power backup;parking;swimming pool;gym
+L0006,T Nagar,1,660,127.88,Full,swimming pool
+L0007,Anna Nagar,3,1310,152.7,Semi,clubhouse;parking;security;lift;garden
+L0008,Velachery,2,870,68.37,Semi,power backup;gym
+L0009,Adyar,2,960,153.83,Full,garden;power backup;lift;parking
+L0010,Anna Nagar,2,940,103.26,Unfurnished,power backup;clubhouse;gym;swimming pool
+L0011,Tambaram,3,1570,70.9,Full,parking
+L0012,Velachery,3,1220,90.04,Unfurnished,garden;clubhouse;power backup
+L0013,T Nagar,2,1010,165.77,Full,power backup;swimming pool;security;clubhouse;gym
+L0014,Anna Nagar,2,800,94.89,Semi,power backup;swimming pool;garden;clubhouse
+L0015,T Nagar,2,980,149.41,Unfurnished,
+L0016,Adyar,1,540,83.06,Semi,swimming pool;clubhouse;lift;gym
+L0017,T Nagar,3,1740,288.48,Full,swimming pool
+L0018,Sholinganallur,4,2460,140.56,Semi,clubhouse;parking;lift;power backup;garden
+L0019,Velachery,3,1470,108.61,Unfurnished,garden;security;parking;power backup;clubhouse
+L0020,Anna Nagar,3,1350,145.86,Unfurnished,lift;swimming pool;garden;security
+L0021,Velachery,1,540,41.32,Unfurnished,swimming pool;power backup
+L0022,T Nagar,2,1180,198.0,Full,security;gym;garden;lift
+L0023,Velachery,2,830,59.84,Unfurnished,parking;clubhouse;gym
+L0024,Tambaram,3,1800,80.06,Semi,clubhouse;parking
+L0025,Adyar,2,1180,201.63,Full,clubhouse;swimming pool;garden
+L0026,Anna Nagar,2,1140,136.56,Semi,gym;lift;swimming pool
+L0027,Tambaram,2,1120,47.35,Semi,swimming pool;power backup;gym
+L0028,Velachery,3,1260,91.86,Full,clubhouse
+L0029,Velachery,1,610,52.1,Full,swimming pool
+L0030,Anna Nagar,2,1120,142.53,Full,security;lift
+L0031,Tambaram,4,2340,119.81,Semi,lift
+L0032,Tambaram,3,1610,66.35,Semi,power backup;lift;clubhouse;swimming pool;security
+L0033,Velachery,1,660,52.83,Full,
+L0034,Velachery,1,650,54.18,Full,gym;lift;garden;power backup
+L0035,Adyar,3,1450,213.59,Unfurnished,lift;garden;security
+L0036,Adyar,2,1020,162.27,Semi,parking;garden;security;swimming pool;power backup
+L0037,Velachery,3,1450,95.86,Semi,garden
+L0038,Tambaram,1,640,28.11,Full,parking;clubhouse;garden;lift
+L0039,Sholinganallur,3,1750,108.04,Semi,lift;gym;swimming pool
+L0040,Velachery,4,1940,126.79,Semi,gym
+L0041,T Nagar,2,910,160.88,Semi,security;clubhouse;power backup
+L0042,T Nagar,2,1040,165.04,Semi,
+L0043,Tambaram,2,1110,50.26,Unfurnished,garden;lift;swimming pool;security;gym
+L0044,Anna Nagar,3,1720,230.16,Semi,lift;gym
+L0045,Tambaram,3,1470,69.21,Unfurnished,lift;swimming pool;parking;security;gym
+L0046,Anna Nagar,3,1720,202.8,Unfurnished,swimming pool;gym;parking;clubhouse;power backup
+L0047,Sholinganallur,2,840,52.32,Semi,lift;parking;power backup;security;garden
+L0048,Anna Nagar,3,1760,240.97,Semi,clubhouse;gym;lift;garden
+L0049,Sholinganallur,4,2750,142.32,Unfurnished,clubhouse;lift;swimming pool;parking
+L0050,Sholinganallur,1,450,30.16,Full,gym;security;parking
+L0051,Adyar,2,810,112.83,Semi,gym;garden;swimming pool;lift
+L0052,Velachery,1,500,34.52,Semi,
+L0053,Anna Nagar,3,1420,168.66,Unfurnished,clubhouse;swimming pool;parking
+L0054,Velachery,2,1110,81.57,Unfurnished,security;clubhouse
+L0055,Adyar,2,1020,133.9,Semi,clubhouse;power backup;lift
+L0056,Anna Nagar,2,1160,144.8,Semi,gym;power backup
+L0057,T Nagar,3,1700,315.75,Full,clubhouse;swimming pool;parking;power backup
+L0058,Anna Nagar,2,1040,138.83,Full,power backup;garden;swimming pool;security;clubhouse
+L0059,Adyar,1,590,92.94,Unfurnished,swimming pool;power backup;parking
+L0060,Adyar,3,1240,193.23,Unfurnished,parking;security
+L0061,Adyar,3,1470,231.14,Semi,security
+L0062,Velachery,4,2510,177.22,Unfurnished,gym;swimming pool;lift
+L0063,Velachery,2,1100,84.41,Full,swimming pool;power backup;garden
+L0064,Velachery,2,940,61.68,Semi,clubhouse;gym;parking
+L0065,Sholinganallur,4,2340,119.91,Unfurnished,gym;clubhouse;security;power backup
+L0066,Tambaram,3,1500,72.64,Unfurnished,
+L0067,Adyar,2,990,152.23,Semi,security;garden;parking;swimming pool
+L0068,Sholinganallur,3,1500,92.39,Full,gym;clubhouse
+L0069,Velachery,3,1700,109.89,Unfurnished,parking;security
+L0070,Sholinganallur,3,1750,118.4,Full,power backup;swimming pool;parking;clubhouse;gym
+L0071,Sholinganallur,3,1560,88.55,Semi,lift
+L0072,Anna Nagar,3,1730,222.83,Semi,clubhouse;parking;power backup
+L0073,Tambaram,3,1310,60.24,Unfurnished,lift;swimming pool;garden;security
+L0074,Anna Nagar,2,1060,138.21,Semi,power backup;parking;garden;gym;lift
+L0075,Sholinganallur,3,1260,63.53,Unfurnished,power backup
+L0076,T Nagar,1,640,108.29,Semi,swimming pool;garden;security;clubhouse;power backup
+L0077,Adyar,2,1110,179.55,Full,security;parking
+L0078,T Nagar,3,1770,284.42,Unfurnished,lift;clubhouse
+L0079,Anna Nagar,1,620,79.79,Semi,security
+L0080,T Nagar,4,2290,394.85,Unfurnished,clubhouse;parking;security;garden
+L0081,Velachery,2,1070,66.78,Unfurnished,lift;garden;clubhouse;parking;security
+L0082,Sholinganallur,1,640,39.8,Semi,swimming pool
+L0083,Tambaram,4,2140,86.15,Unfurnished,power backup
+L0084,Velachery,3,1440,94.22,Semi,swimming pool;security;garden;parking;power backup
+L0085,Anna Nagar,3,1590,223.22,Full,
+L0086,Adyar,3,1390,184.25,Unfurnished,swimming pool;clubhouse;gym
+L0087,Anna Nagar,2,1080,150.64,Full,power backup;swimming pool
+L0088,Velachery,3,1680,108.87,Unfurnished,power backup;gym;lift;clubhouse
+L0089,Tambaram,3,1220,56.28,Full,gym;power backup
+L0090,T Nagar,1,500,74.97,Semi,gym;lift;garden;swimming pool;clubhouse
+L0091,Tambaram,3,1270,63.93,Full,swimming pool;lift;clubhouse;power backup;gym
+L0092,Anna Nagar,2,940,112.42,Semi,lift;clubhouse;garden;power backup;swimming pool
+L0093,Sholinganallur,2,910,59.37,Full,security;swimming pool
+L0094,Sholinganallur,2,1070,56.7,Semi,security;swimming pool
+L0095,Sholinganallur,3,1510,75.94,Unfurnished,lift;parking;power backup;swimming pool;garden
+L0096,Tambaram,4,2460,121.59,Full,parking;lift;clubhouse
+L0097,Adyar,3,1560,235.65,Full,lift;security;power backup
+L0098,Sholinganallur,1,450,24.63,Semi,security;swimming pool;power backup;clubhouse
+L0099,Sholinganallur,4,2380,145.36,Full,
+L0100,Adyar,1,480,72.43,Semi,swimming pool;clubhouse;power backup;gym;security
+L0101,Sholinganallur,1,510,30.78,Semi,gym;power backup
+L0102,T Nagar,3,1330,253.19,Full,lift;garden;parking;security
+L0103,Tambaram,3,1670,70.31,Unfurnished,security;power backup
